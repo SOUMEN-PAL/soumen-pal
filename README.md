@@ -1,5 +1,6 @@
 <h1 align="center">Hi 👋, I'm Soumen Pal</h1>
 <h3 align="center">Kotlin Multiplatform & Android developer at <a href="https://zynetic.co">Zynetic</a> · Delhi, India</h3>
+<p align="center">🌐 Portfolio: <a href="https://sudo-apt-install-brain.dev/"><b>sudo-apt-install-brain.dev</b></a></p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=soumen-pal&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
