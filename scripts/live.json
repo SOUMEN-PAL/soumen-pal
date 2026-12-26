@@ -1,0 +1,30 @@
+[
+  {
+    "kind": "commit",
+    "title": "Pushed to Potfolio",
+    "body": "Keep the cloud from getting lost among the toys",
+    "when": "2026-12-26T07:40:18Z",
+    "url": "https://github.com/SOUMEN-PAL/Potfolio/commit/c762551c9b2dbc5d91819dd773fea0f5360b1c58"
+  },
+  {
+    "kind": "pull",
+    "title": "PR open at network-international",
+    "body": "Add Swift Package Manager support (#110)",
+    "when": "2026-10-08T11:55:50Z",
+    "url": "https://github.com/network-international/payment-sdk-ios/pull/110"
+  },
+  {
+    "kind": "article",
+    "title": "New on Medium",
+    "body": "Why You MUST Use a Singleton Preference DataStore in Kotlin Multiplatform (Especially on iOS)",
+    "when": "2025-11-25T12:19:42.000Z",
+    "url": "https://medium.com/@soumenpal3241/why-you-must-use-a-singleton-preference-datastore-in-kotlin-multiplatform-especially-on-ios-aea23f2a0886"
+  },
+  {
+    "kind": "commit",
+    "title": "Pushed to BookAMovie",
+    "body": "Add admin user and session list endpoints",
+    "when": "2026-08-26T19:04:19Z",
+    "url": "https://github.com/SOUMEN-PAL/BookAMovie/commit/308ad22015bd91dbc18556fb81f894d7370b8e97"
+  }
+]
