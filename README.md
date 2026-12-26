@@ -25,7 +25,7 @@ Every toy on this page was filmed on [my portfolio](https://sudo-apt-install-bra
 
 ## Just in
 
-I built a push notification SDK, so of course my README gets notifications. Tap one.
+I built a push notification SDK, so of course my README gets notifications. A fresh batch lands every morning. Tap one.
 
 <!-- live:start (scripts/live.mjs writes what is between these marks) -->
 <p align="center"><a
