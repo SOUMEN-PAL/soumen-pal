@@ -23,8 +23,9 @@ const [x, y, width, height] = t.clip;
 for (let i = 0; i < fps * secs; i++) {
   const at = i / fps;
   while (cues.length && cues[0][0] <= at + 1e-6) await cues.shift()[1](p, at);
-  if (t.during) await t.during(p, at, secs);
-  await p.js(`__clock.step(${1000 / fps}, ${parts})`);
+  // A finger needs the page's clock to move on with it, or it has no speed.
+  if (t.fine) for (let k = 0; k < parts; k++) { await t.during(p, at + k / parts / fps, secs); await p.js(`__clock.step(${1000 / fps / parts})`); }
+  else { if (t.during) await t.during(p, at, secs); await p.js(`__clock.step(${1000 / fps}, ${parts})`); }
   await writeFile(new URL(String(i).padStart(4, '0') + '.png', dir), await p.shot({ x, y, width, height }));
 }
 if (p.logs.length) console.log(name, p.logs.slice(0, 4)); await p.close(); console.log(name, 'done', Math.round((Date.now() - began) / 1000) + ' s');

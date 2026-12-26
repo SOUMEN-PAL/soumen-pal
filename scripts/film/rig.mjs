@@ -13,6 +13,10 @@ const CLOCK = `(() => {
   let held = false, offset = 0, at = 0;
   const now = () => held ? at : realNow() - offset;
   performance.now = now; Date.now = () => Math.round(day0 + now());
+  // The 3D reads the document's timeline. Held, that is the film's clock; before, no frame counts as slow, so the 3D keeps its full sharpness.
+  let real = 0, even = 0, shift = null;
+  Object.defineProperty(AnimationTimeline.prototype, 'currentTime', { configurable: true, get() {
+    if (held) { shift ??= even - at; return at + shift; } const n = realNow(); even += Math.min(n - real, 20); real = n; return even; } });
   // frames
   const queue = new Map(); let id = 1;
   const pump = () => { if (!held && queue.size) run(now()); };
