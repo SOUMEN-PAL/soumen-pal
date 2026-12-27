@@ -29,7 +29,7 @@ I built a push notification SDK, so of course my README gets notifications. A fr
 
 <!-- live:start (scripts/live.mjs writes what is between these marks) -->
 <p align="center"><a
-  href="https://github.com/SOUMEN-PAL/Potfolio/commit/c762551c9b2dbc5d91819dd773fea0f5360b1c58"><img src="assets/live/1.svg" alt="Pushed to Potfolio, 26 Dec: Keep the cloud from getting lost among the toys"></a><a
+  href="https://github.com/SOUMEN-PAL/Potfolio/commit/15ebaea3c44c018ec16b4e05cb6eb3fee8fbf696"><img src="assets/live/1.svg" alt="Pushed to Potfolio, 26 Dec: Keep the reader's place on the first screen of the opening"></a><a
   href="https://github.com/network-international/payment-sdk-ios/pull/110"><img src="assets/live/2.svg" alt="PR open at network-international, 8 Oct: Add Swift Package Manager support (#110)"></a><a
   href="https://medium.com/@soumenpal3241/why-you-must-use-a-singleton-preference-datastore-in-kotlin-multiplatform-especially-on-ios-aea23f2a0886"><img src="assets/live/3.svg" alt="New on Medium, Nov 2025: Why You MUST Use a Singleton Preference DataStore in Kotlin Multiplatform (Especially on iOS)"></a><a
   href="https://github.com/SOUMEN-PAL/BookAMovie/commit/308ad22015bd91dbc18556fb81f894d7370b8e97"><img src="assets/live/4.svg" alt="Pushed to BookAMovie, 26 Aug: Add admin user and session list endpoints"></a></p>
